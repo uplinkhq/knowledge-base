@@ -3,41 +3,20 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "astro": "astro",
-    "start": "astro dev",
-    "dev": "astro dev",
-    "build": "astro build",
+    "build": "mkdir -p dist && cp public/_redirects public/404.html dist/",
     "deploy": "bin/deploy",
-    "cf:dev": "npm run build && wrangler dev",
-    "preview": "astro preview",
+    "dev": "npm run build && wrangler dev",
     "deploy:worker": "wrangler deploy --tag \"$(printf %.12s \"${WORKERS_CI_COMMIT_SHA:-local}\")\" --message \"${WORKERS_CI_COMMIT_SHA:-local}\""
-  },
-  "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.2",
-    "@astrojs/starlight": "0.43.2",
-    "astro": "^7.3.5"
   },
   "devDependencies": {
     "wrangler": "latest"
-  },
-  "browserslist": {
-    "production": [
-      ">0.5%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 3 chrome version",
-      "last 3 firefox version",
-      "last 5 safari version"
-    ]
   },
   "engines": {
     "node": ">=24.0"
   },
   "allowScripts": {
-    "esbuild": true,
     "workerd": true,
-    "fsevents": false
+    "fsevents": false,
+    "esbuild": true
   }
 }

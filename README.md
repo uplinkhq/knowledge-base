@@ -1,10 +1,8 @@
-# Uplink Knowledge Base
+# Uplink Knowledge Base (redirects)
 
-Our Knowledge Base is built using [Starlight](https://starlight.astro.build/) on [Astro](https://astro.build/) and hosted on [Cloudflare Workers](https://workers.cloudflare.com/).
-
-The Knowledge Base is live at: https://uplink.tech/knowledge-base/
-
-If you would like to add or change anything, or even just fix a typo, please open a [Pull Request](https://github.com/uplinkhq/knowledge-base/pulls)!
+The knowledge base moved into [Uplink's FAQs](https://uplink.tech/faq). This
+[Cloudflare Worker](https://workers.cloudflare.com/) only redirects its old
+addresses below https://uplink.tech/knowledge-base/ (`public/_redirects`).
 
 ## Development
 
